@@ -1,30 +1,25 @@
 Welcome to the GEO1005_2017_G08 wiki!
 
-**Urban planning scenario**
+**Urban planning scenario about walkability**
 
-Rotterdam is a big metropolitan city in which the mobility is based on commuting by car and bike. The analysis of the pedestrian movement of the previous Masterplan indicated that the amount of the pedestrian movement was quite low and that the walking conditions and infrastructure were poor at some parts of the city. Low walkability has an impact on different aspects of the environment of a city and the most important are:
-Low pedestrian activity can be disadvantageous for the local retail, and business as a vital pedestrian activity can deliver economic growth to the area it takes place. 
+Rotterdam is a big metropolitan city in which the mobility is based on commuting by car and bike. The analysis of the pedestrian movement of the previous Masterplan indicated that the amount of the pedestrian movement was quite low and that the walking conditions and infrastructure were poor at some parts of the city.
 
+High walkability has several positive effects on the city:
+Pedestrian activity can be beneficial for local businesses, delivering economic growth to the area. 
+The mobility of local residents improves, allowing them access to a wider array of jobs and services without having to own or use a vehicle.
+More people using the street increases the feeling of safety and having an engaged community, which in turn creates a more pleasant living environment for everyone. Good walkability is an important aspect of a livable city. However, it can be difficult to plan for, as it does not only stem from infrastructure itself.
 
-vitality of the community, 
- Thus, the current Masterplan gives directions to enhance the pedestrian mobility through the city.
-
-
- For this programmatic period, the directions suggest that the actual users of the streets will participate in the decision process to make the streets more walkable.
-
- 
-
- reason the planning authorities of the city decides to upgrade the walkability of the streets by involving the participation of different kind of potential 'walkers'. 
+In order to achieve walkability in the city of Rotterdam we are developing a decision tool that gives answer to the following questions:
+Which are the most and least attractive streets of the city? Which streets have the biggest and smallest variation of uses like shops, houses, bars etc., Where are the most and the least comfortable and safe streets to walk in? 
+This tool also provides citizens with a simple channel to give feedback on their local streets. In extension, it can be useful for planners to find good existing examples and design improvements to worse locations.
 
 ---
 
 **The use case**
 
-Johnnie Walker has just arrived at his hotel room in Rotterdam for a conference. In the morning he has to get to the venue to meet his associates, but he is not quite sure how to get there. The room was booked by Mario's employer, and he's a busy man, so he hasn't had time to think about the details. All he knows is that the place should be pretty close and he can walk there.
-
-There are of course many routes he can take, but they have different properties. In the morning, Mario simply wants to get to his destination as quickly as possible. This is simple enough. In the afternoon, on his way back to the hotel, he has more time and decides to explore the city. For this, the surroundings should be more interesting, especially since Mario enjoys street photography and has his camera with him. However, since he's carrying a lot of expensive electronics, he wants a safe environment to walk around. The ideal route would pass various restaurants and cafés, since at some point he'll also get hungry. Finally, Mario wants to buy a gift for his wife, so he needs to find a good shop.
-
-Luckily, we have the perfect tool for the job! Mario can open his phone and navigate to xxxxxx, where he can enter his preferences and get suggestions for many different routes between the hotel and conference center. He can for instance specify how much he values a direct route or a pleasant environment, or add intermediate stops.
+Johnnie Walker is a resident of Rotterdam that also works there. He walks every day minutes from his home to the metro station in his neighborhood and 5 minutes from the destination station to his office. He also follows the same pattern of transportation on his way back home. During his monotonous walk to the office, he starts to realize that the walking conditions are not really satisfying as there are some situations that he would like to change. He knows what is going wrong but he does not know how to react. Johnnie Walker now wishes he was able to report to the municipality or someone expert his positive and experience of the streets hoping that this could make the walking process better. 
+Arriving at the office, while preparing his coffee he shares his thoughts about walking with his colleague Jack. Jack commutes with his car and he remembers listening this morning about a tool for walkability in the city of Rotterdam, on the radio. 
+Johnnie is really excited to hear about that and immediately downloads the "Rott Roam" app in his phone. During the lunch break, he opens the app and checks how it works. He needs to create a user profile, 
 
 ---
 
