@@ -11,15 +11,18 @@ More people using the street increases the feeling of safety and having an engag
 
 In order to achieve walkability in the city of Rotterdam we are developing a decision tool that gives answer to the following questions:
 Which are the most and least attractive streets of the city? Which streets have the biggest and smallest variation of uses like shops, houses, bars etc., Where are the most and the least comfortable and safe streets to walk in? 
-This tool also provides citizens with a simple channel to give feedback on their local streets. In extension, it can be useful for planners to find good existing examples and design improvements to worse locations.
+This tool also provides citizens with a simple channel to give feedback on their local streets. In extension, the citizens suggestions will be a useful tool that will support planners in the decision making process. 
 
 ---
 
 **The use case**
 
-Johnnie Walker is a resident of Rotterdam that also works there. He walks every day minutes from his home to the metro station in his neighborhood and 5 minutes from the destination station to his office. He also follows the same pattern of transportation on his way back home. During his monotonous walk to the office, he starts to realize that the walking conditions are not really satisfying as there are some situations that he would like to change. He knows what is going wrong but he does not know how to react. Johnnie Walker now wishes he was able to report to the municipality or someone expert his positive and experience of the streets hoping that this could make the walking process better. 
+Johnnie Walker is a resident of the suburbs of Rotterdam that works in an office located at the center of the city. He walks every day minutes from his home to the metro station in his neighborhood and 5 minutes from the destination station to his office. He also follows the same pattern of transportation on his way back home. During his monotonous walk to the office, he starts to realize that the walking conditions are not really satisfying as there are some situations that he would like to change. He knows what is going wrong but he does not know how to react. Johnnie Walker now wishes he was able to report to the municipality or someone expert his positive and experience of the streets hoping that this could make the walking process better. 
 Arriving at the office, while preparing his coffee he shares his thoughts about walking with his colleague Jack. Jack commutes with his car and he remembers listening this morning about a tool for walkability in the city of Rotterdam, on the radio. 
-Johnnie is really excited to hear about that and immediately downloads the "Rott Roam" app in his phone. During the lunch break, he opens the app and checks how it works. He needs to create a user profile, 
+Johnnie is really excited to hear about that and he immediately downloads the "Rott Roam" app in his phone. During the lunch break, he opens the app and checks how it works. After he finishes work he can use the app on his way back home! First, he is asked to create a user profile, but he is impatient and skips this step! Now he adds the location of the street he wants to give feedback for. The next step is to rate this street on given criteria about the safety, comfort, variation in services, ...
+He also has the option to upload a photo or a comment for this position. 
+Now Johnnie submits his feedback. He is asked to fill in these questions: 'age', 'mobility issues', 'purpose of walking'.  He also gets a notice that if he register these questions will not be aksed again! He submits the answers and his grading is calculated to the whole rating of the street. He can see how his grades changed the previous grade of the street. 
+
 
 ---
 
