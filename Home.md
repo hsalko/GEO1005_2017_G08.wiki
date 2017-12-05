@@ -23,8 +23,15 @@ Johnnie is really excited to hear about that and he immediately downloads the "R
 He also has the option to upload a photo or a comment for this position. 
 Now Johnnie submits his feedback. He is asked to fill in these questions: 'age', 'mobility issues', 'purpose of walking'.  He also gets a notice that if he register these questions will not be aksed again! He submits the answers and his grading is calculated to the whole rating of the street. He can see how his grades changed the previous grade of the street. 
 
+---
+
+**Basic data model**
+
+![Diagram of data model](https://i.imgur.com/NPGu5EN.png)
 
 ---
+
+**OLD**
 
 **Basic process**
 
