@@ -28,6 +28,12 @@ Now Johnnie submits his feedback. He is asked to fill in these questions: 'age',
 **Basic data model**
 
 ![Diagram of data model](https://i.imgur.com/NPGu5EN.png)
+---
+**Analysis Workflow**
+
+*INPUT*
+[Analysis Workflow](https://docs.google.com/spreadsheets/d/177XN__7A7sa3QAKGOg5vecC5IHIhFGX9PmVD2_Towpg/edit#gid=0)
+
 
 ---
 
@@ -40,3 +46,5 @@ Now Johnnie submits his feedback. He is asked to fill in these questions: 'age',
 **UI concept**
 
 ![UI concept](https://i.imgur.com/qQLzETe.png)
+
+---
