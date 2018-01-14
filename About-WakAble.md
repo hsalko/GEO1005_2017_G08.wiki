@@ -1,4 +1,4 @@
-![WalkAble](https://imgur.com/a/DrGdc.png)
+![WalkAble](https://imgur.com/AcviIU6)
 
 
 Walkable is an SDSS plug-in for QGIS which was created to provide information and navigation to users according to their preferences and the walkability of the selected routes. It is a decision-making tool for users but also a useful tool for urban planners as they can extract conclusions from users’ feedback.
