@@ -26,7 +26,6 @@ This tool also provides citizens with a simple channel to give feedback on their
 ---
 
 ***
-**OLD**
 
 **Basic process**
 
