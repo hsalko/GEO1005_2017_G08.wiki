@@ -26,3 +26,9 @@ This tool also provides citizens with a simple channel to give feedback on their
 ---
 
 ***
+**OLD**
+
+**Basic process**
+
+![Flowchart of the basic functionality](https://i.imgur.com/ftMPVRI.png)
+
