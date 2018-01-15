@@ -1,11 +1,14 @@
-<p align="justify">The plugin is a first attempt to support the user in the route-selection process. It is also an immature tool to help the city specialists in the planning and design process. </p>
-To further develop WalkAble some additional actions could be taken:
+<p align="justify">The plugin is a first attempt to support the user in the route-selection process. It is also an immature tool to help the city specialists in the planning and design process. 
+To further develop WalkAble, some additional actions could be taken:</p>
+
 
 -**Functionality**
    * create the WalkAble app available on users' phones
 
 -**Pedestrian Perspective**
-   * something something
+   * Add a new layer to the map that includes all the users' feedback at real time. 
+   * The users' ratings will be an extra parameter that contribute to the final walkability level
+
 
 -**Planners Perspective**
   * User will be able to upload photos of the street that to further support the feedback given
