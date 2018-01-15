@@ -1,15 +1,11 @@
-### _**Welcome to the GEO1005_2017_G08 wiki!**_ ###
+### _**Welcome to the wiki about walkability in the city of Rotterdam!**_ ###
 
-SDSS Project about walkability 
+This is a project about developing a Spatial Decision Support System for  walkability 
 
-### **Group 8:**
+_The project was implemented by:_
 
-Anastasia Anastasiadou
-
-Heikki Salko
-
-Ioanna Tsakalakidou 
-
+Anastasia Anastasiadou | Heikki Salko | Ioanna Tsakalakidou 
+***
 # **Urban planning scenario about walkability**
 
 ### **The existing situation**
@@ -28,3 +24,5 @@ Which are the most and least attractive streets of the city? Which streets have 
 This tool also provides citizens with a simple channel to give feedback on their local streets. In extension, the citizens suggestions will be a useful tool that will support planners in the decision making process. </p>
 
 ---
+
+***
