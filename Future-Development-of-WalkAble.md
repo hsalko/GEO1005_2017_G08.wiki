@@ -6,12 +6,13 @@ To further develop WalkAble, some additional actions could be taken:</p>
    * create the WalkAble app available on users' phones
 
 -**Pedestrian Perspective**
-   * Add a new layer to the map that includes all the users' feedback at real time. 
+   * Add a new layer to the map that includes all the users' feedback at real time 
    * The users' ratings will be an extra parameter that contribute to the final walkability level
+   * In the personal detail dialog, the user will be also able to add the BSN number and gain extra benefits depending on the frequency of using the app
 
 
 -**Planners Perspective**
-  * User will be able to upload photos of the street that to further support the feedback given
+  * User will be able to upload photos of the street to further support the feedback given, that the planners can make use of
 
 
 
