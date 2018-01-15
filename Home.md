@@ -23,7 +23,6 @@ The mobility of local residents improves, allowing them access to a wider array 
 Which are the most and least attractive streets of the city? Which streets have the biggest and smallest variation of uses like shops, houses, bars etc., Where are the most and the least comfortable and safe streets to walk in? 
 This tool also provides citizens with a simple channel to give feedback on their local streets. In extension, the citizens suggestions will be a useful tool that will support planners in the decision making process. </p>
 
----
 
 ***
 
